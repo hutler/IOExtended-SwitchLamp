@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "IOExtended_SwitchLamp",
+  "project_id": "49f15b6c-a852-45ec-a407-27331dca1520"
+}
